@@ -40,6 +40,8 @@ $ActivationPrefrence = $NodeClone |Set-VMXActivationPreference -activationprefer
 $Nodeclone | start-vmx 
 
 ``` 
+############
+```Powershell
 
 PS E:\GitHub> Get-Command -Module vmxtoolkit
 
@@ -117,5 +119,5 @@ Function        Set-VMXVnet                                        vmxtoolkit
 Function        Start-VMX                                          vmxtoolkit
 Function        Stop-VMX                                           vmxtoolkit
 Function        Suspend-VMX                                        vmxtoolkit
-
+```
 
