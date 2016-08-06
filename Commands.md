@@ -60,7 +60,19 @@
 <h2 id="Set-VMXserialPipe">Set-VMXserialPipe</h2>
 <h2 id="Set-VMXSharedFolder">Set-VMXSharedFolder</h2>
 <h2 id="Set-VMXSharedFolderState">Set-VMXSharedFolderState</h2>
-<h2 id="Set-VMXSize">Set-VMXSize</h2>
+<h2 id="Set-VMXSize">Set-VMXSize</h2>  
+set-vmxsize sets the size of a vm sizes are:  
+`
+-Size <Object>
+    Size
+    'XS'  = 1vCPU, 512MB
+    'S'   = 1vCPU, 768MB
+    'M'   = 1vCPU, 1024MB
+    'L'   = 2vCPU, 2048MB
+    'XL'  = 2vCPU, 4096MB
+    'TXL' = 4vCPU, 6144MB
+    'XXL' = 4vCPU, 8192MB
+`
 <h2 id="Set-VMXTemplate">Set-VMXTemplate</h2>
 <h2 id="Set-VMXVnet">Set-VMXVnet</h2>
 <h2 id="Start-VMX">Start-VMX</h2>
