@@ -62,7 +62,7 @@
 <h2 id="Set-VMXSharedFolderState">Set-VMXSharedFolderState</h2>
 <h2 id="Set-VMXSize">Set-VMXSize</h2>  
 set-vmxsize sets the size of a vm sizes are:  
-`
+```Powershell
 -Size <Object>
     Size
     'XS'  = 1vCPU, 512MB
@@ -72,7 +72,7 @@ set-vmxsize sets the size of a vm sizes are:
     'XL'  = 2vCPU, 4096MB
     'TXL' = 4vCPU, 6144MB
     'XXL' = 4vCPU, 8192MB
-`
+```
 <h2 id="Set-VMXTemplate">Set-VMXTemplate</h2>
 <h2 id="Set-VMXVnet">Set-VMXVnet</h2>
 <h2 id="Start-VMX">Start-VMX</h2>
