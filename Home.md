@@ -55,84 +55,111 @@ $ActivationPrefrence = $NodeClone |Set-VMXActivationPreference -activationprefer
 $Nodeclone | start-vmx 
 
 ``` 
-############
+
+
+***
+
+Available commands:
+
 ```Powershell
 
 PS E:\GitHub> Get-Command -Module vmxtoolkit
 
-CommandType     Name                                               ModuleName
------------     ----                                               ----------
-Function        Add-VMXScsiDisk                                    vmxtoolkit
-Function        Connect-VMXNetworkAdapter                          vmxtoolkit
-Function        convert-VMXdos2unix                                vmxtoolkit
-Function        Copy-VMXDirHost2Guest                              vmxtoolkit
-Function        copy-VMXfile2guest                                 vmxtoolkit
-Function        Disconnect-VMXNetworkAdapter                       vmxtoolkit
-Function        Get-VMwareVersion                                  vmxtoolkit
-Function        Get-VMX                                            vmxtoolkit
-Function        Get-VMXActivationPreference                        vmxtoolkit
-Function        Get-VMXAnnotation                                  vmxtoolkit
-Function        Get-VMXConfig                                      vmxtoolkit
-Function        Get-VMXConfigVersion                               vmxtoolkit
-Function        Get-VMXDisplayName                                 vmxtoolkit
-Function        Get-VMXGuestOS                                     vmxtoolkit
-Function        Get-VMXHWVersion                                   vmxtoolkit
-Function        Get-VMXIdeDisk                                     vmxtoolkit
-Function        Get-VMXInfo                                        vmxtoolkit
-Function        Get-VMXIPAddress                                   vmxtoolkit
-Function        Get-VMXmemory                                      vmxtoolkit
-Function        Get-VMXNetwork                                     vmxtoolkit
-Function        Get-VMXNetworkAdapter                              vmxtoolkit
-Function        Get-VMXNetworkAddress                              vmxtoolkit
-Function        Get-VMXNetworkConnection                           vmxtoolkit
-Function        Get-VMXProcessesInGuest                            vmxtoolkit
-Function        Get-VMXProcessor                                   vmxtoolkit
-Function        Get-VMXRun                                         vmxtoolkit
-Function        Get-VMXscenario                                    vmxtoolkit
-Function        Get-VMXScsiController                              vmxtoolkit
-Function        Get-VMXScsiDisk                                    vmxtoolkit
-Function        Get-VMXSnapshot                                    vmxtoolkit
-Function        Get-VMXSnapshotconfig                              vmxtoolkit
-Function        Get-VMXTemplate                                    vmxtoolkit
-Function        Get-VMXToolsState                                  vmxtoolkit
-Function        Get-VMXUUID                                        vmxtoolkit
-Function        Get-yesnoabort                                     vmxtoolkit
-Function        Invoke-VMXBash                                     vmxtoolkit
-Function        Invoke-VMXexpect                                   vmxtoolkit
-Function        Invoke-VMXPowerShell                               vmxtoolkit
-Function        New-VMXClone                                       vmxtoolkit
-Function        New-VMXGuestPath                                   vmxtoolkit
-Function        New-VMXLinkedClone                                 vmxtoolkit
-Function        New-VMXScsiDisk                                    vmxtoolkit
-Function        New-VMXSnapshot                                    vmxtoolkit
-Function        Optimize-VMXDisk                                   vmxtoolkit
-Function        remove-vmx                                         vmxtoolkit
-Function        Remove-VMXserial                                   vmxtoolkit
-Function        Remove-VMXSnapshot                                 vmxtoolkit
-Function        Repair-VMXDisk                                     vmxtoolkit
-Function        Resize-VMXDiskfile                                 vmxtoolkit
-Function        Restore-VMXSnapshot                                vmxtoolkit
-Function        Search-VMXPattern                                  vmxtoolkit
-Function        Set-VMXActivationPreference                        vmxtoolkit
-Function        Set-VMXAnnotation                                  vmxtoolkit
-Function        Set-VMXDisconnectIDE                               vmxtoolkit
-Function        Set-VMXDisplayName                                 vmxtoolkit
-Function        Set-VMXLinuxDNS                                    vmxtoolkit
-Function        Set-VMXLinuxNetwork                                vmxtoolkit
-Function        Set-VMXMainMemory                                  vmxtoolkit
-Function        Set-VMXmemory                                      vmxtoolkit
-Function        Set-VMXNetworkAdapter                              vmxtoolkit
-Function        Set-VMXprocessor                                   vmxtoolkit
-Function        Set-VMXscenario                                    vmxtoolkit
-Function        Set-VMXserialPipe                                  vmxtoolkit
-Function        Set-VMXSharedFolder                                vmxtoolkit
-Function        Set-VMXSharedFolderState                           vmxtoolkit
-Function        Set-VMXSize                                        vmxtoolkit
-Function        Set-VMXTemplate                                    vmxtoolkit
-Function        Set-VMXToolsReminder                               vmxtoolkit
-Function        Set-VMXVnet                                        vmxtoolkit
-Function        Start-VMX                                          vmxtoolkit
-Function        Stop-VMX                                           vmxtoolkit
-Function        Suspend-VMX                                        vmxtoolkit
+CommandType     Name                                               Version    Source
+-----------     ----                                               -------    ------
+Function        Add-VMXScsiDisk                                    4.5.3.1    vmxtoolkit
+Function        Connect-VMXcdromImage                              4.5.3.1    vmxtoolkit
+Function        Connect-VMXNetworkAdapter                          4.5.3.1    vmxtoolkit
+Function        Convert-VMXdos2unix                                4.5.3.1    vmxtoolkit
+Function        Copy-VMXDirHost2Guest                              4.5.3.1    vmxtoolkit
+Function        Copy-VMXFile2Guest                                 4.5.3.1    vmxtoolkit
+Function        Copy-VMXFile2Host                                  4.5.3.1    vmxtoolkit
+Function        Disconnect-VMXNetworkAdapter                       4.5.3.1    vmxtoolkit
+Function        Expand-VMXDiskfile                                 4.5.3.1    vmxtoolkit
+Function        Get-VMwareVersion                                  4.5.3.1    vmxtoolkit
+Function        Get-VMX                                            4.5.3.1    vmxtoolkit
+Function        Get-VMXActivationPreference                        4.5.3.1    vmxtoolkit
+Function        Get-VMXAnnotation                                  4.5.3.1    vmxtoolkit
+Function        Get-VMXConfig                                      4.5.3.1    vmxtoolkit
+Function        Get-VMXConfigVersion                               4.5.3.1    vmxtoolkit
+Function        Get-VMXDisplayName                                 4.5.3.1    vmxtoolkit
+Function        Get-VMXGuestOS                                     4.5.3.1    vmxtoolkit
+Function        Get-VMXHWVersion                                   4.5.3.1    vmxtoolkit
+Function        Get-VMXIdeDisk                                     4.5.3.1    vmxtoolkit
+Function        Get-VMXInfo                                        4.5.3.1    vmxtoolkit
+Function        Get-VMXIPAddress                                   4.5.3.1    vmxtoolkit
+Function        Get-VMXmemory                                      4.5.3.1    vmxtoolkit
+Function        Get-VMXNetwork                                     4.5.3.1    vmxtoolkit
+Function        Get-VMXNetworkAdapter                              4.5.3.1    vmxtoolkit
+Function        Get-VMXNetworkAdapterDisplayName                   4.5.3.1    vmxtoolkit
+Function        Get-VMXNetworkAddress                              4.5.3.1    vmxtoolkit
+Function        Get-VMXNetworkConnection                           4.5.3.1    vmxtoolkit
+Function        Get-VMXProcessesInGuest                            4.5.3.1    vmxtoolkit
+Function        Get-VMXProcessor                                   4.5.3.1    vmxtoolkit
+Function        Get-VMXRun                                         4.5.3.1    vmxtoolkit
+Function        Get-VMXscenario                                    4.5.3.1    vmxtoolkit
+Function        Get-VMXScsiController                              4.5.3.1    vmxtoolkit
+Function        Get-VMXScsiDisk                                    4.5.3.1    vmxtoolkit
+Function        Get-VMXsharedFolder                                4.5.3.1    vmxtoolkit
+Function        Get-VMXSnapshot                                    4.5.3.1    vmxtoolkit
+Function        Get-VMXSnapshotconfig                              4.5.3.1    vmxtoolkit
+Function        Get-VMXTemplate                                    4.5.3.1    vmxtoolkit
+Function        Get-VMXToolsState                                  4.5.3.1    vmxtoolkit
+Function        Get-VMXUUID                                        4.5.3.1    vmxtoolkit
+Function        Get-VMXVariable                                    4.5.3.1    vmxtoolkit
+Function        Get-VMXVTBit                                       4.5.3.1    vmxtoolkit
+Function        Get-yesno                                          4.5.3.1    vmxtoolkit
+Function        Get-yesnoabort                                     4.5.3.1    vmxtoolkit
+Function        Import-VMXOVATemplate                              4.5.3.1    vmxtoolkit
+Function        Invoke-VMXBash                                     4.5.3.1    vmxtoolkit
+Function        Invoke-VMXexpect                                   4.5.3.1    vmxtoolkit
+Function        Invoke-VMXPowerShell                               4.5.3.1    vmxtoolkit
+Function        Invoke-VMXScript                                   4.5.3.1    vmxtoolkit
+Function        New-VMX                                            4.5.3.1    vmxtoolkit
+Function        New-VMXClone                                       4.5.3.1    vmxtoolkit
+Function        New-VMXGuestPath                                   4.5.3.1    vmxtoolkit
+Function        New-VMXLinkedClone                                 4.5.3.1    vmxtoolkit
+Function        New-VMXScsiDisk                                    4.5.3.1    vmxtoolkit
+Function        New-VMXSnapshot                                    4.5.3.1    vmxtoolkit
+Function        Optimize-VMXDisk                                   4.5.3.1    vmxtoolkit
+Function        Remove-vmx                                         4.5.3.1    vmxtoolkit
+Function        Remove-VMXScsiDisk                                 4.5.3.1    vmxtoolkit
+Function        Remove-VMXserial                                   4.5.3.1    vmxtoolkit
+Function        Remove-VMXSnapshot                                 4.5.3.1    vmxtoolkit
+Function        Repair-VMXDisk                                     4.5.3.1    vmxtoolkit
+Function        Resize-VMXDiskfile                                 4.5.3.1    vmxtoolkit
+Function        Restore-VMXSnapshot                                4.5.3.1    vmxtoolkit
+Function        Search-VMXPattern                                  4.5.3.1    vmxtoolkit
+Function        Set-VMXActivationPreference                        4.5.3.1    vmxtoolkit
+Function        Set-VMXAnnotation                                  4.5.3.1    vmxtoolkit
+Function        Set-VMXDisconnectIDE                               4.5.3.1    vmxtoolkit
+Function        Set-VMXDisplayName                                 4.5.3.1    vmxtoolkit
+Function        Set-VMXDisplayScaling                              4.5.3.1    vmxtoolkit
+Function        Set-VMXGuestOS                                     4.5.3.1    vmxtoolkit
+Function        Set-VMXHWversion                                   4.5.3.1    vmxtoolkit
+Function        Set-VMXIDECDrom                                    4.5.3.1    vmxtoolkit
+Function        Set-VMXLinuxDNS                                    4.5.3.1    vmxtoolkit
+Function        Set-VMXLinuxNetwork                                4.5.3.1    vmxtoolkit
+Function        Set-VMXMainMemory                                  4.5.3.1    vmxtoolkit
+Function        Set-VMXmemory                                      4.5.3.1    vmxtoolkit
+Function        Set-VMXnestedHVEnabled                             4.5.3.1    vmxtoolkit
+Function        Set-VMXNetworkAdapter                              4.5.3.1    vmxtoolkit
+Function        Set-VMXprocessor                                   4.5.3.1    vmxtoolkit
+Function        Set-VMXScenario                                    4.5.3.1    vmxtoolkit
+Function        Set-VMXScsiController                              4.5.3.1    vmxtoolkit
+Function        Set-VMXserialPipe                                  4.5.3.1    vmxtoolkit
+Function        Set-VMXSharedFolder                                4.5.3.1    vmxtoolkit
+Function        Set-VMXSharedFolderState                           4.5.3.1    vmxtoolkit
+Function        Set-VMXSize                                        4.5.3.1    vmxtoolkit
+Function        Set-VMXTemplate                                    4.5.3.1    vmxtoolkit
+Function        Set-VMXToolsReminder                               4.5.3.1    vmxtoolkit
+Function        Set-VMXUUID                                        4.5.3.1    vmxtoolkit
+Function        Set-VMXVnet                                        4.5.3.1    vmxtoolkit
+Function        Set-VMXVTBit                                       4.5.3.1    vmxtoolkit
+Function        Start-VMX                                          4.5.3.1    vmxtoolkit
+Function        Stop-VMX                                           4.5.3.1    vmxtoolkit
+Function        Suspend-VMX                                        4.5.3.1    vmxtoolkit
+Function        Test-VMXFileInGuest                                4.5.3.1    vmxtoolkit
+Function        Wait-VMXuserloggedIn                               4.5.3.1    vmxtoolkit
 ```
 
