@@ -1,6 +1,6 @@
 Welcome to the vmxtoolkit wiki!
 
-vmxtoolkit is a set of PowerShell commands using the [VIX API](https://blogs.vmware.com/vix/2008/07/what-is-vix-and.html) for creating and Controlling new VMs from clones and linked clones.
+vmxtoolkit is a set of PowerShell commands using the [VIX API](https://blogs.vmware.com/vix/2008/07/what-is-vix-and.html) for creating and controlling new VMs from clones and linked clones.
 
 ![logo](https://cloud.githubusercontent.com/assets/8255007/17695850/ce034d40-63aa-11e6-8cb7-69a9b914334d.gif)
 
