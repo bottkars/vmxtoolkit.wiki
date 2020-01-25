@@ -8,7 +8,7 @@ Besides creating snaps and clones, a lot of additional helpers are added to modi
 
 Most of the commands expect the VMto be offline.
 
-A typical clone Sequence would be:
+A typical clone Sequence might be:
 1. Identify a base snapshot
 1. Create a linked clone from the base snapshot
 1. Rename the displayname of the VM ( Default is clone of... )
@@ -18,15 +18,19 @@ A typical clone Sequence would be:
 Example:
 
 ``` Powershell
+
+### Select the 'base' snapshot of a VM and if necessary create it
 $MasterVMX = get-vmx -path .\Server2012Master
 $Basesnap = $MasterVMX | Get-VMXSnapshot | where Snapshot -Match "Base"
 if (!$Basesnap) 
         {
          Write-verbose "Base snap does not exist, creating now"
-        $Basesnap = $MasterVMX | New-VMXSnapshot -SnapshotName BASE
+        $Basesnap = $MasterVMX | New-VMXSnapshot -SnapshotName Base
         }
-####Build Machines
+
+### Clone the 'base' snapshot into a new $NodeClone object
 $NodeClone = $MasterVMX | Get-VMXSnapshot | where Snapshot -Match "Base" | New-VMXLinkedClone -CloneName MyClone
+
 ### Add some Disks
 foreach ($LUN in (1..3))
             {
@@ -34,13 +38,20 @@ foreach ($LUN in (1..3))
             $Newdisk = $Nodeclone | New-VMXScsiDisk -NewDiskSize $Disksize -NewDiskname $Diskname
             $AddDisk = $NodeClone | Add-VMXScsiDisk -Diskname $Newdisk.Diskname -LUN $LUN -Controller $SCSI
             }
+
 ### Connect Custom Network
 $Netadapter = $Nodeclone | Set-VMXNetworkAdapter -Adapter 0 -ConnectionType custom -AdapterType vmxnet3 
 $Net = $Nodeclone |  Set-VMXVnet -Adapter 0 -vnet $vmnet -config $NodeClone.Config   | Out-Null
+
+### Configure the display name 
 $Displayname = $NodeClone | Set-VMXDisplayName -DisplayName "WindowsDev"
+
+### 
 $MainMem = $NodeClone | Set-VMXMainMemory -usefile:$false # uses Windows swap insted of a VM File
 $Scenario = $NodeClone |Set-VMXscenario -Scenarioname WinDev -Scenario 7
 $ActivationPrefrence = $NodeClone |Set-VMXActivationPreference -activationpreference 1
+
+### Start the newly cloned and configured VM
 $Nodeclone | start-vmx 
 
 ``` 
