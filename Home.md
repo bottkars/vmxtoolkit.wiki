@@ -1,17 +1,19 @@
 Welcome to the vmxtoolkit wiki!
-vmktoolkit is a set of powershell command around VIX API for creating and Controlling new vm´s from clones and linked clones
+
+vmxtoolkit is a set of PowerShell commands using the [VIX API](https://blogs.vmware.com/vix/2008/07/what-is-vix-and.html) for creating and Controlling new VMs from clones and linked clones.
+
 ![logo](https://cloud.githubusercontent.com/assets/8255007/17695850/ce034d40-63aa-11e6-8cb7-69a9b914334d.gif)
 
-Beside creating snaps and clones, a lot of additional helpers are added to modify a vm´s configuration, like adding and changing nics and Networks, changing Memory and cpu and many other things.
-most of the commands expect the vm to be offline.
+Besides creating snaps and clones, a lot of additional helpers are added to modify a VM´s configuration, like adding and changing NICs and Networks, changing memory and CPU and many other things.
 
-a typical clone Sequence would be:
+Most of the commands expect the VMto be offline.
 
-identify a base snapshot
-create a linked clone from snapshot
-rename the displayname of the vm ( Default is clone of... )
-adjust Network
-start the vm
+A typical clone Sequence would be:
+1. Identify a base snapshot
+1. Create a linked clone from the base snapshot
+1. Rename the displayname of the VM ( Default is clone of... )
+1. Adjust Network settings/configuration
+1. Start the VM
 
 Example:
 
